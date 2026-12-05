@@ -765,7 +765,7 @@
               <span class="spec-chip">${I.nfc}NFC-traceable</span>
             </div>
             <div class="reveal in d3 flex flex-wrap gap-3 mt-9">
-              <button class="btn-primary" onclick="TREVEAN.addToCart('${slug}')">Add to Cart · ${esc(b.price)}</button>
+              <button class="btn-primary" data-tv-add="${slug}">Add to Cart · ${esc(b.price)}</button>
               <a href="#story" class="btn-outline">Trace the Origin</a>
             </div>
           </div>
@@ -1004,7 +1004,7 @@
         <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium" style="letter-spacing:-0.02em;">Bring ${esc(b.name)}<br>into your kitchen</h2>
         <p class="font-body text-lg text-muted mt-6 max-w-xl mx-auto" style="line-height:1.7;">Guaranteed-fresh, ethically sourced, and traceable to the exact grove it grew in.</p>
         <div class="flex flex-wrap justify-center gap-3 mt-9">
-          <button class="btn-primary" onclick="TREVEAN.addToCart('${slug}')">Add to Cart · ${esc(b.price)}</button>
+          <button class="btn-primary" data-tv-add="${slug}">Add to Cart · ${esc(b.price)}</button>
           <a href="shop.html#subscribe" class="btn-outline">Subscribe &amp; Save</a>
         </div>
       </div>
